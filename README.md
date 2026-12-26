@@ -63,6 +63,7 @@ Experiment configuration. Should almost always be set manually:
 
 Backends configuration. No need to set these manually if you are using the provided Docker Compose configurations, as they will be set automatically based on the backend you choose. If you are running OntoLogX locally, you should set these variables according to your backend configuration:
 
+‘’配置这个的时候需要改一下相关信息，本地化‘’
 - `NEO4J_URI`: The URI of the Neo4j database (default: `bolt://localhost:7687`).
 - `NEO4J_USERNAME`: The username for the Neo4j database (default: `neo4j`).
 - `NEO4J_PASSWORD`: The password for the Neo4j database (default: `password`).

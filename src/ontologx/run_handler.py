@@ -96,6 +96,7 @@ class RunHandler:
             graph_pred = parser.parse(event, context)
             total_time += time.time() - start_time
 
+            # debug 2 -- get to know how the graph build
             if graph_pred is None:
                 logger.warning("Event '%s' could not be parsed.", event)
                 # Add an empty graph to the list of predicted graphs
@@ -157,6 +158,7 @@ class RunHandler:
 
         return store
 
+    # debug 3 -- how to develop the calculation way
     def __compute_metrics(
         self,
         y_pred: list[GraphDocument],

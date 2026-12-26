@@ -12,6 +12,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
+# 其他大模型？
 _DEFAULT_LLM_MODELS = {
     "openai": "gpt-oss-20b",
     "ollama": "llama3.2:3b",

@@ -40,8 +40,8 @@ def main() -> None:
     logger.info("Parser type: '%s'", config.parser_type)
 
     run_handler = RunHandler(config)
-
     for run_index in range(config.n_runs):
+        # 只是多做几次吗？然后来判断？
         logger.info("----------------------")
         logger.info("Run %d", run_index + 1)
         run_handler.start_new_run()
